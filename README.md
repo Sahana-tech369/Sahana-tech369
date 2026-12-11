@@ -1,15 +1,34 @@
-# 💫 About Me:
-### 👩‍💻 About Me<br><br>- 🔭 I'm currently working on improving my Java DSA skills and building my first project.<br>- 🤝 I'm looking to collaborate on beginner-friendly Java and Web Development projects.<br>- 🙋 I'm looking for help with problem-solving, full-stack development, and placement preparation.<br>- 🌱 I'm currently learning Java, Data Structures & Algorithms, HTML, CSS, and SQL.<br>- 💬 Ask me about Java, DSA, LeetCode, and my coding journey.<br>- ⚡ Fun fact: I love learning new technologies and dream of travelling around the world!<br>- 🎯 My goal: To become a skilled Software Developer.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:1F6FEB&height=160&text=SAHANA&fontSize=52&fontColor=ffffff&fontAlignY=42&desc=Computer%20Science%20Student%20%7C%20Aspiring%20Software%20Developer&descSize=16&descAlignY=72" width="100%" alt="Sahana, Computer Science student and aspiring Software Developer" />
+</p>
 
+```java
+public class Sahana {
+    String role     = "Computer Science Engineering Student";
+    String goal     = "Software Developer";
+    String[] focus  = {"Java", "Data Structures & Algorithms", "LeetCode"};
+    String learning = "JavaScript";
+}
+```
 
-## 🌐 Socials:
-[![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Sahana m Sahana m) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sahanakanasogi@gmail.com) 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Sahana-tech369&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Sahana-tech369&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Sahana-tech369&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Tech Stack
 
----
-[![](https://komarev.com/ghpvc/?username=Sahana-tech369&icon=0&color=0)](https://visitcount.itsvg.in)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript_(learning)-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Featured Work
+
+| Repository | About |
+|---|---|
+| [**LeetCode Solutions**](https://github.com/Sahana-tech369/LEETCODE_SOLUTION) | My LeetCode solutions in Java |
+| [**Java DSA Practice**](https://github.com/Sahana-tech369/java-dsa-practice) | Data structures and algorithms practice |
+| [**Frontend Learning**](https://github.com/Sahana-tech369/FRONTEND-LEARNING) | My web development learning work |
+| [**AI Detection Systems**](https://github.com/Sahana-tech369/AI-THREE-DECTECTION-SYSTEMTS) | AI detection systems project |
+
+### Consistency
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Sahana-tech369&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</p>
