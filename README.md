@@ -1,27 +1,34 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:1F6FEB&height=160&text=SAHANA&fontSize=52&fontColor=ffffff&fontAlignY=42&desc=Computer%20Science%20Student%20%7C%20Aspiring%20Software%20Developer&descSize=16&descAlignY=72" width="100%" alt="Sahana, Computer Science student and aspiring Software Developer" />
+</p>
 
-# Hi, I'm Sahana! 👋
+```java
+public class Sahana {
+    String role     = "Computer Science Engineering Student";
+    String goal     = "Software Developer";
+    String[] focus  = {"Java", "Data Structures & Algorithms", "LeetCode"};
+    String learning = "JavaScript";
+}
+```
 
-### 👩‍💻 About Me
-- 🎓 Computer Science Engineering Student
-- 💻 Learning Java and Data Structures & Algorithms
-- 🌐 Exploring HTML and CSS
-- 🧩 Practicing coding problems on LeetCode
-- 🚀 Always learning something new!
+### Tech Stack
 
-### 💻 Tech Stack
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript_(learning)-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+### Featured Work
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+| Repository | About |
+|---|---|
+| [**LeetCode Solutions**](https://github.com/Sahana-tech369/LEETCODE_SOLUTION) | My LeetCode solutions in Java |
+| [**Java DSA Practice**](https://github.com/Sahana-tech369/java-dsa-practice) | Data structures and algorithms practice |
+| [**Frontend Learning**](https://github.com/Sahana-tech369/FRONTEND-LEARNING) | My web development learning work |
+| [**AI Detection Systems**](https://github.com/Sahana-tech369/AI-THREE-DECTECTION-SYSTEMTS) | AI detection systems project |
 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+### Consistency
 
-![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
-
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sahana-tech369&show_icons=true&theme=tokyonight)
-
-### 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Sahana-tech369&theme=tokyonight)
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Sahana-tech369&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</p>
